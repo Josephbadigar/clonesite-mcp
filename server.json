@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.clonesite/clonesite",
+  "title": "CloneSite",
+  "description": "Reverse engineer any website: your AI gets a measured kit, rebuilds the page and judges its work.",
+  "version": "1.0.0",
+  "websiteUrl": "https://clonesite.dev",
+  "icons": [{ "src": "https://clonesite.dev/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://clonesite.dev/mcp" }]
+}
