@@ -7,7 +7,7 @@ Reverse engineer any website from Claude Code, Codex, Cursor or any other MCP ap
 - **Website:** https://clonesite.dev
 - **Address:** `https://clonesite.dev/mcp` (streamable HTTP, sign-in with OAuth, no API key)
 - **In the terminal:** `npx clonesite@latest` ([on npm](https://www.npmjs.com/package/clonesite)), with the same account and pages
-- **Price:** the first 2 pages are free. [After that](https://clonesite.dev/pricing), 10 pages cost $9.
+- **Price:** the first 2 pages are free. [After that](https://clonesite.dev/pricing), Pro is 40 pages a month, and Developer Lifetime is unlimited on your own Context.dev key.
 
 This repository holds the instructions and the entry for the MCP registry. The server itself is hosted and its source isn't public. The command is one readable file in the npm package.
 
