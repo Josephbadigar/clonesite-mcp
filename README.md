@@ -27,6 +27,8 @@ Then type `/mcp`, choose clonesite and sign in.
 codex mcp add clonesite --url https://clonesite.dev/mcp
 ```
 
+In the ChatGPT desktop app, use **Codex** mode (switch at the top left). In ChatGPT mode, commands can't go online, so the page can't be measured or judged.
+
 **Cursor**, in `.cursor/mcp.json`:
 
 ```json
@@ -66,7 +68,7 @@ make it yours: change the name to Northlight and nothing else
 | --- | --- |
 | `rebuild_site` | Asks what you want: your own version, an exact copy or an explanation. Then captures one page, or up to 5 pages of a site. For Next.js with Tailwind, HTML with Tailwind, or plain HTML |
 | `get_kit` | Waits for the capture and returns the kit |
-| `read_kit` | Reads the kit file by file, for apps whose commands have no internet access |
+| `read_kit` | Reads the kit file by file, for a rough version in apps whose commands have no internet access. Such a page can't be measured or judged |
 | `make_it_yours` | Changes only what you name: brand name, logo, colors, words, fonts, pictures, links |
 | `free_pictures` | Finds free pictures that match the ones on the page |
 | `credits` | Your pages left and your recent sites |
