@@ -2,7 +2,7 @@
 
 # CloneSite MCP server
 
-Reverse engineer any website from Claude Code, Codex, Cursor or any other MCP app. Give your AI a link. CloneSite measures the page in a real browser and hands over a kit. Your AI writes the page again as your own code, and a judge in the kit compares it with the original, section by section.
+Reverse engineer any website from Claude Code, Codex, Cursor or any other MCP app. Give your AI a link. CloneSite measures the page in a real browser and hands over a kit. Your AI builds it again as your own page, with your name, words, pictures and colors, and a judge in the kit compares it with the original, section by section. An exact copy or just an explanation works too: it asks before it starts.
 
 - **Website:** https://clonesite.dev
 - **Address:** `https://clonesite.dev/mcp` (streamable HTTP, sign-in with OAuth, no API key)
@@ -37,8 +37,8 @@ codex mcp add clonesite --url https://clonesite.dev/mcp
 ## Say it
 
 ```
-clone mysite.com
-clone mysite.com/pricing with plain HTML and CSS
+rebuild mysite.com as my own
+clone mysite.com/pricing exactly, with plain HTML and CSS
 reverse engineer mysite.com and explain how it's made, don't build it
 make it yours: change the name to Northlight and nothing else
 ```
@@ -47,24 +47,24 @@ make it yours: change the name to Northlight and nothing else
 
 | Tool | What it does |
 | --- | --- |
-| `clone_site` | Captures one page, or up to 5 pages of a site. For Next.js with Tailwind, HTML with Tailwind, or plain HTML |
-| `get_clone` | Waits for the capture and returns the kit |
+| `rebuild_site` | Asks what you want: your own version, an exact copy or an explanation. Then captures one page, or up to 5 pages of a site. For Next.js with Tailwind, HTML with Tailwind, or plain HTML |
+| `get_kit` | Waits for the capture and returns the kit |
 | `make_it_yours` | Changes only what you name: brand name, logo, colors, words, fonts, pictures, links |
 | `free_pictures` | Finds free pictures that match the ones on the page |
-| `credits` | Your pages left and your recent clones |
+| `credits` | Your pages left and your recent sites |
 
 ## What's in a kit
 
 - Pictures of every section, on a computer and on a phone
 - All words, the images, the type, colors and spacing
 - Every hover, menu and animation with its timing. For pages with GSAP, three.js or shaders: the scroll map, the scene and the shader code the browser received
-- `clonesite.mjs`, a small Node script without packages. `look` measures the original in your own browser, `judge` compares your build with it and says PASS, NOT YET, or UNVERIFIED with the reason
+- `clonesite.mjs`, a small Node script without packages. `look` measures the original in your own browser, `judge` compares your build with it, finds what's left of the original's brand, and says PASS, NOT YET, or UNVERIFIED with the reason
 
 It sees what a browser sees. Server code, databases and pages behind a login aren't part of it.
 
 ## Whose page is it?
 
-Clone pages you own or have permission to copy. Text, pictures, logos and fonts belong to whoever made them, so swap what you have no rights to before you publish. [The longer answer, with sources](https://clonesite.dev/guides/is-it-legal-to-clone-a-website).
+Make exact copies only of pages you own or have permission to copy. Text, pictures, logos and fonts belong to whoever made them. That's why a rebuild uses your own. [The longer answer, with sources](https://clonesite.dev/guides/is-it-legal-to-clone-a-website).
 
 ## Help
 
