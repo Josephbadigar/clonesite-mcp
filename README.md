@@ -1,14 +1,15 @@
 <img src="logo.svg" alt="CloneSite" height="44">
 
-# CloneSite MCP server
+# CloneSite: MCP server and command line
 
 Reverse engineer any website from Claude Code, Codex, Cursor or any other MCP app. Give your AI a link. CloneSite measures the page in a real browser and hands over a kit. Your AI builds it again as your own page, with your name, words, pictures and colors, and a judge in the kit compares it with the original, section by section. An exact copy or just an explanation works too: it asks before it starts.
 
 - **Website:** https://clonesite.dev
 - **Address:** `https://clonesite.dev/mcp` (streamable HTTP, sign-in with OAuth, no API key)
+- **In the terminal:** `npx clonesite@latest` ([on npm](https://www.npmjs.com/package/clonesite)), with the same account and pages
 - **Price:** the first 2 pages are free. [After that](https://clonesite.dev/pricing), 10 pages cost $9.
 
-This repository holds the instructions and the entry for the MCP registry. The server itself is hosted and its source isn't public.
+This repository holds the instructions and the entry for the MCP registry. The server itself is hosted and its source isn't public. The command is one readable file in the npm package.
 
 ## Connect
 
@@ -34,6 +35,22 @@ codex mcp add clonesite --url https://clonesite.dev/mcp
 
 **Any other app:** add a remote MCP server or custom connector with the address above.
 
+## In the terminal, without MCP
+
+```sh
+npx clonesite@latest stripe.com
+```
+
+It asks what you want, opens your browser for the sign-in, captures the page and puts the kit in a new folder. Then it gives you one sentence for your AI. It needs Node 18.17 or newer.
+
+| Command | What it does |
+| --- | --- |
+| `npx clonesite@latest <address>` | Captures a page. Add `--rebuild`, `--exact` or `--explain` to answer the question in advance |
+| `npx clonesite@latest kit` | Gets the newest kit again, at no charge |
+| `npx clonesite@latest list` | Your pages left and your recent captures |
+| `npx clonesite@latest pictures "ceramic vase"` | Finds free pictures for your version |
+| `npx clonesite@latest help` | Everything else, also for scripts and AI agents |
+
 ## Say it
 
 ```
@@ -43,7 +60,7 @@ reverse engineer mysite.com and explain how it's made, don't build it
 make it yours: change the name to Northlight and nothing else
 ```
 
-## Tools
+## MCP tools
 
 | Tool | What it does |
 | --- | --- |
