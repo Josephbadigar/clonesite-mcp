@@ -66,6 +66,7 @@ make it yours: change the name to Northlight and nothing else
 | --- | --- |
 | `rebuild_site` | Asks what you want: your own version, an exact copy or an explanation. Then captures one page, or up to 5 pages of a site. For Next.js with Tailwind, HTML with Tailwind, or plain HTML |
 | `get_kit` | Waits for the capture and returns the kit |
+| `read_kit` | Reads the kit file by file, for apps whose commands have no internet access |
 | `make_it_yours` | Changes only what you name: brand name, logo, colors, words, fonts, pictures, links |
 | `free_pictures` | Finds free pictures that match the ones on the page |
 | `credits` | Your pages left and your recent sites |
