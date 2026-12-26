@@ -1,6 +1,8 @@
 <img src="logo.svg" alt="CloneSite" height="44">
 
 # CloneSite: MCP server and command line
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-josephbadigar-clonesite-mcp-74c71d6c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-josephbadigar-clonesite-mcp-74c71d6c)
+
 
 Reverse engineer any website from Claude Code, Codex, Cursor or any other MCP app. Give your AI a link. CloneSite measures the page in a real browser and hands over a kit. Your AI builds it again as your own page, with your name, words, pictures and colors, and a judge in the kit compares it with the original, section by section. An exact copy or just an explanation works too: it asks before it starts.
 
